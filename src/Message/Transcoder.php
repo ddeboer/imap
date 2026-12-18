@@ -232,6 +232,7 @@ final class Transcoder
         'unicode-1-1-utf-7'         => 'UTF-7',
         'unicode-1-1-utf-8'         => 'UTF-8',
         'unicode-2-0-utf-7'         => 'UTF-7',
+        'us=ascii'                  => 'us-ascii',
         'visual'                    => 'ISO-8859-8',
         'windows-31j'               => 'Shift_JIS',
         'windows-949'               => 'EUC-KR',
